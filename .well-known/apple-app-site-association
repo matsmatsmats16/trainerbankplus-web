@@ -1,7 +1,7 @@
 {
   "applinks": {
     "details": [
-      { "appIDs": ["Y7PU4W4UTY.de.trainerbank.spieler.probe"], "components": [{ "/": "/spieler/*" }] }
+      { "appIDs": ["Y7PU4W4UTY.de.trainerbank.spieler.test"], "components": [{ "/": "/spieler/*" }] }
     ]
   },
   "webcredentials": {
