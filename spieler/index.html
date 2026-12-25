@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Einladung zur Spieler-App</title>
+<style>
+body { font: 18px/1.5 system-ui, sans-serif; max-width: 32rem; margin: 0 auto; padding: 2rem 1.25rem; color: #14261b; background: #fff; }
+h1 { font-size: 1.6rem; line-height: 1.2; }
+button { font: inherit; padding: .75rem 1.25rem; border: 0; border-radius: .75rem; background: #14532d; color: #fff; }
+</style>
+</head>
+<body>
+<h1>Dein Trainer hat dich eingeladen</h1>
+<ol>
+<li>Installiere die Spieler-App. Den Link dazu bekommst du von deinem Trainer.</li>
+<li>Komm danach hierher zurück und tippe <strong>noch einmal auf deinen Einladungslink</strong>.</li>
+</ol>
+<p>Öffnet sich die App nicht? Kopiere den Link und füge ihn in der App ein.</p>
+<p><button id="copy" type="button">Einladungslink kopieren</button> <span id="done" role="status"></span></p>
+<p>Der Link ist nur für dich. Leite ihn nicht weiter.</p>
+<script>
+// Der Teil hinter # bleibt im Browser. Diese Seite schickt nichts ab und lädt nichts nach.
+const button = document.getElementById("copy"), done = document.getElementById("done");
+if (!/^#[A-Za-z0-9_-]{43}$/.test(location.hash)) { button.disabled = true; done.textContent = "In dieser Adresse fehlt deine Einladung."; }
+button.onclick = () => navigator.clipboard.writeText(location.href).then(() => { done.textContent = "Kopiert"; }, () => { done.textContent = "Bitte die Adresse oben von Hand kopieren."; });
+</script>
+</body>
+</html>

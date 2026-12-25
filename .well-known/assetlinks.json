@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "de.trainerbank.spieler.probe",
+      "sha256_cert_fingerprints": ["09:1B:07:4F:B4:27:8F:86:C9:5F:0C:1A:FF:AF:06:23:CB:FC:B4:95:84:43:10:C1:38:78:C0:02:0C:A9:A6:11"]
+    }
+  }
+]
